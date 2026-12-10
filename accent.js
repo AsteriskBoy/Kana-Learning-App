@@ -91,7 +91,7 @@
     .kana-accent-picker.open .kana-accent-label { max-width: 0; padding: 0; opacity: 0; pointer-events: none; }
     .kana-accent-dots {
       display: inline-flex; align-items: center; gap: 7px;
-      max-width: 0; padding: 0; opacity: 0; overflow: hidden; visibility: hidden;
+      max-width: 0; padding: 0; opacity: 0; visibility: hidden;
       transition: max-width 0.32s ease, padding 0.32s ease, opacity 0.25s ease 0.05s, visibility 0s linear 0.32s;
     }
     .kana-accent-picker.open .kana-accent-dots {
