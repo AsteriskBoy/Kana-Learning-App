@@ -25,7 +25,8 @@
       setup.style.display = 'block';
     } else {
       // Setup → parent page
-      const parent = page === 'quiz.html' ? 'hiragana.html' : 'katakana.html';      location.href = parent;
+      const parent = page === 'quiz.html' ? 'hiragana.html' : 'katakana.html';
+      location.href = parent;
     }
   }
 
@@ -41,17 +42,6 @@
     }
   });
 
-   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') {
-      // Don't intercept if user is typing in an input
-      if (document.activeElement && document.activeElement.tagName === 'INPUT') {
-        document.activeElement.blur();
-        return;
-      }
-      const handler = backMap[page];
-      if (handler) handler();
-    }
-  });
   // Undo fade-out state when the browser restores this page via Back/Forward
   window.addEventListener('pageshow', e => {
     if (!e.persisted) return;
