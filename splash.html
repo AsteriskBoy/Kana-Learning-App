@@ -416,6 +416,10 @@
         }
       }, 300);
     });
+    // Restore visibility when the browser brings this page back via Back
+    window.addEventListener('pageshow', e => {
+      if (e.persisted) document.body.style.opacity = '';
+    });
   </script>
 
   <script src="keys.js"></script>
