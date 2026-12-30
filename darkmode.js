@@ -336,7 +336,7 @@
 
     /* Titlebar */
     body.light #custom-titlebar { background: #f8f5ee; border-bottom-color: #dcd3c4; }
-    body.light .titlebar-title { color: var(--gold) !important; font-weight: 600; }
+    body.light .titlebar-title { color: #ffffff !important; font-weight: 600; }
     body.light .tb-btn { color: #42382e !important; }
     body.light .tb-btn:hover { background: rgba(20,18,16,0.08); color: #141210 !important; }
 
