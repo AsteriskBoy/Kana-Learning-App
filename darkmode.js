@@ -237,7 +237,7 @@
     body.dark .card:hover .card-tag { color: var(--vermillion) !important; border-color: var(--vermillion) !important; }
 
     body.dark #custom-titlebar { background: #13100e; border-bottom-color: #2a2420; }
-    body.dark .titlebar-title { color: var(--gold) !important; }
+    body.dark .titlebar-title { color: #ffffff !important; }
     body.dark .tb-btn { color: var(--gold) !important; }
     body.dark .tb-btn:hover { background: rgba(255,255,255,0.06); color: var(--ink) !important; }
 
